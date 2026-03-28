@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "env": {
+    "PYTHON_VERSION": "3.x"
+  },
+  "functions": {
+    "main.py": {
+      "runtime": "python3.x"
+    }
+  }
+}
